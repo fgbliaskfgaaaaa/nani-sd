@@ -1,0 +1,12 @@
+SDCardManager/
+├── .github/
+│   └── workflows/
+│       └── build.yml
+├── app/
+├── docs/
+├── build.gradle.kts
+├── settings.gradle.kts
+├── gradle.properties
+├── README.md
+├── LICENSE
+└── .gitignore
